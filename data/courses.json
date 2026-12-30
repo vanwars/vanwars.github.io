@@ -147,6 +147,12 @@
             "title": "Industry Team Project",
             "description": "A studio-based software development course where students work as a development team building software for a client, operating under technical, organizational, and time constraints. The course focuses on learning tools and techniques while delivering value to clients by understanding their needs, navigating constraints, and making informed tradeoffs throughout the development process.",
             "sessions": {
+                "2026-2027": [
+                    {
+                        "period": "Spring",
+                        "url": "https://csci373-apps.github.io/spring2027/"
+                    }   
+                ],
                 "2025-2026": [
                     {
                         "period": "Spring",
@@ -192,6 +198,12 @@
             "title": "Visualizing & Communicating Data",
             "description": "Through this course, students learn how to select between different visual displays of information, assess the usability and effectiveness of data interfaces, communicate data insights through clear, compelling narratives, and understand the possibilities and challenges of using interactive data tools to inform public planning.",
             "sessions": {
+                "2026-2027": [
+                    {
+                        "period": "Spring",
+                        "url": "https://mser521.github.io/spring2027/"
+                    }
+                ],
                 "2025-2026": [
                     {
                         "period": "Fall",
